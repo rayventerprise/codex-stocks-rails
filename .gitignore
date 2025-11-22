@@ -1,0 +1,25 @@
+# Ignore bundler config.
+/.bundle
+
+# Ignore all logfiles and tempfiles.
+/log/*
+/tmp/*
+!/log/.keep
+!/tmp/.keep
+
+# Ignore pidfiles, sockets, and caches.
+/storage/*
+!/storage/.keep
+
+# Ignore generated assets and build artifacts.
+/public/assets
+/app/assets/builds
+/node_modules
+/.yarn/cache
+
+db/*.sqlite3
+db/*.sqlite3-*
+
+# Ignore master key for decrypting credentials and more.
+/config/master.key
+/config/credentials.yml.enc
